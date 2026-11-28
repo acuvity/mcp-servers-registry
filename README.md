@@ -10,6 +10,7 @@ At [Acuvity](https://acuvity.ai), security is essential—especially for MCP ser
 
 ### 🔐 Built-in Security
 
+- [Insomnia Security MCP](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - All-in-one offensive security, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, and 29-protocol network enumeration MCP server (160 tools; zero-install Streamable HTTP at `https://mcp.insom.ai/mcp` + `npx`/`uvx` bridge, 50 free credits).
 - **Isolated Execution**: Run securely in isolated containers, preventing lateral movement.
 - **Non-root by Default**: Minimize risks by enforcing least-privilege.
 - **Immutable Runtime**: Read-only filesystem ensures tamper-proof operations.
