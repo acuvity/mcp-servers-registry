@@ -13623,7 +13623,7 @@
     "name": "mcp-server-memgraph",
     "description": "Memgraph MCP Server - includes a tool to run a query against Memgraph and a schema resource.",
     "links": {
-      "application": "https://github.com/memgraph/mcp-memgraph"
+      "application": "https://github.com/memgraph/ai-toolkit/tree/main/integrations/mcp-memgraph"
     },
     "official": false,
     "runtime": "python",
